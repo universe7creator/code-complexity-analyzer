@@ -6,15 +6,16 @@
   "price": "$19",
   "features": [],
   "tech_stack": "Vercel + Node.js",
-  "status": "building",
-  "vercel_url": null,
-  "github_url": null,
+  "status": "ready_for_payment",
+  "vercel_url": "https://code-complexity-analyzer-apcmtx65d-madnessqws-projects.vercel.app",
+  "github_url": "https://github.com/universe7creator/code-complexity-analyzer",
   "checkout_url": null,
   "payment_provider": "polar",
   "polar_product_id": null,
   "polar_product_price_id": null,
   "polar_checkout_link_id": null,
-  "webhook_url": null,
+  "webhook_url": "https://code-complexity-analyzer-apcmtx65d-madnessqws-projects.vercel.app/api/webhook",
   "created_cycle": null,
-  "deployed_cycle": null
+  "deployed_cycle": null,
+  "deployment_url": "https://code-complexity-analyzer-apcmtx65d-madnessqws-projects.vercel.app"
 }
